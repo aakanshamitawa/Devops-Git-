@@ -1,0 +1,8 @@
+Hello DevOps
+DevOps is a blend of cultural philosophies, practices, and tools that unifies and automates software development (Dev) and IT operations (Ops) so teams can build, test, and release software faster and more reliably.
+
+Core Pillars
+
+• Shared ownership & culture: Breaks down silos between developers, QA, security (often called DevSecOps), and operations so teams share responsibility from planning through production.
+• Automation: Uses CI/CD pipelines, Infrastructure as Code (IaC), and configuration management to reduce manual handoffs and errors.
+• Rapid feedback loops: Relies on logging, monitoring, and observability to catch issues early and feed lessons back into future releases
